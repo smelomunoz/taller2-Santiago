@@ -1,6 +1,6 @@
 print("Hola mundo")
 print("Mi nombre es Santiago")
-lista = [4.8 , 4.5, 3.7, 4.2, 4.9]
+lista = [4.8 , 4.5, 3.7, 4.2, 4.7]
 print("Lista:", lista)
 
 print("El último elemento de la lista es:", lista[-1])
